@@ -1,0 +1,4 @@
+config/conexion.php
+.vscode/
+.DS_Store
+Thumbs.db
