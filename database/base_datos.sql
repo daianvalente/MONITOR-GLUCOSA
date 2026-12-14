@@ -61,11 +61,12 @@ INSERT INTO momentos_medicion (descripcion) VALUES
 ('Pre-cena'),
 ('Post-cena'),
 ('Madrugada'),
-('Sensor continuo');
+('Antes de ejercicio'),
+('Después de ejercicio')   ;
 
 -- Usuario de prueba 
 INSERT INTO usuarios (nombre, email, password_hash, rol, rango_min, rango_max) VALUES
-('Paciente Demo', 'paciente@ejemplo.com', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'paciente', 80, 180);
+('Paciente Demo', 'paciente@ejemplo.com', '$2y$10$e0MYzXyjpJS7Pd0RVvHwHe.u9d7M8.9pQ2X4vL6nB8cR1tY3uI5oK', 'paciente', 80, 180);
 
 -- Mediciones iniciales para probar el monitor en tiempo real y sus reportes
 INSERT INTO mediciones (id_usuario, id_momento, valor_glucosa, tendencia, insulina_unidades, carbohidratos_gr, observaciones, fecha_hora) VALUES
